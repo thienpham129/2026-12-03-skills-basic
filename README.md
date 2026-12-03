@@ -1,5 +1,9 @@
 # Collaborative Next.js Website Skills
 
+## Skill interaction diagram
+
+![Diagram showing how Manager, Developer, and Tester skills connect](./skill-interactions.svg)
+
 ## Existing skills
 
 - `hello-world` — simple greeting utility; retained as-is apart from the shared handoff guidance.
